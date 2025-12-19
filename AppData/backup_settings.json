@@ -1,0 +1,11 @@
+{
+  "EnableAutoBackup": true,
+  "BackupFrequency": "Daily",
+  "DailyBackupTime": 2,
+  "WeeklyBackupDay": 0,
+  "MonthlyBackupDay": "1",
+  "RetentionDays": 30,
+  "MaxBackupCount": 10,
+  "AutoBackupType": "Full",
+  "LastModified": "2025-12-11T16:38:35.7862582+08:00"
+}
